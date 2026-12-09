@@ -2,7 +2,7 @@
 
 # Binary Rainfall Prediction Using XGBoost
 
-* **Summary**
+**Summary**
 This repository holds an attempt to apply XGBoost to predict the probability of rainfall using meteorological features using data from the "Binary Prediction with a Rainfall Dataset" (https://www.kaggle.com/competitions/playground-series-s5e3/overview).
 
 ## Overview
