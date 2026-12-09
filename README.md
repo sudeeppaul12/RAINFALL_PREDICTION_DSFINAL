@@ -90,10 +90,6 @@ The model was trained in Python through Jupyter Notebook on a Macbook Air. The t
 
 ### Performance Comparison
 
-* Clearly define the key performance metric(s).
-* Show/compare results in one table.
-* Show one (or few) visualization(s) of results, for example ROC curves.
-
 | Dataset | ROC-AUC | Accuracy | Precision | Recall | F1 Score |
 |---|---:|---:|---:|---:|---:|
 | Validation | 0.842 | 0.851 | 0.872 | 0.939 | 0.904 |
